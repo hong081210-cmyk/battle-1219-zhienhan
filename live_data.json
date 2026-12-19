@@ -1,33 +1,33 @@
 {
-  "update_time": "2026-12-19 19:28:10",
+  "update_time": "2026-12-19 19:28:56",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥801.77",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥851.90",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1819,
-      "total_amount": 6552.3099999999995,
+      "total_qty": 1822,
+      "total_amount": 6592.08,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118624",
-          "qty": 1376,
-          "amount": 5827.879999999999,
+          "stock_display": "118622",
+          "qty": 1378,
+          "amount": 5863.36,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9847,
-              "qty": 153,
-              "amount": 2943.72
+              "stock": 9846,
+              "qty": 154,
+              "amount": 2962.9599999999996
             },
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9891,
-              "qty": 109,
-              "amount": 1770.1599999999999
+              "stock": 9890,
+              "qty": 110,
+              "amount": 1786.3999999999999
             },
             {
               "sku_title": "不兑换链接",
@@ -73,9 +73,9 @@
         {
           "title": "成长计划",
           "item_id": "7734346535",
-          "stock_display": "823857",
-          "qty": 8,
-          "amount": 211.13,
+          "stock_display": "823856",
+          "qty": 9,
+          "amount": 215.42000000000002,
           "skus": [
             {
               "sku_title": "鸡蛋",
@@ -87,9 +87,9 @@
             {
               "sku_title": "牛奶",
               "price": 4.29,
-              "stock": 9959,
-              "qty": 3,
-              "amount": 12.870000000000001
+              "stock": 9958,
+              "qty": 4,
+              "amount": 17.16
             },
             {
               "sku_title": "水蜜桃",
@@ -130,6 +130,33 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:28:56",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9847,
+          "curr_stock": 9846,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "19:28:56",
+          "item": "朔风鸣渡",
+          "sku": "造景贴纸",
+          "prev_stock": 9891,
+          "curr_stock": 9890,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "19:28:56",
+          "item": "成长计划",
+          "sku": "牛奶",
+          "prev_stock": 9959,
+          "curr_stock": 9958,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "19:27:25",
           "item": "朔风鸣渡",
@@ -1002,40 +1029,13 @@
           "curr_stock": 9891,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "18:42:38",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9893,
-          "curr_stock": 9892,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:42:38",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9916,
-          "curr_stock": 9915,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:41:52",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99245,
-          "curr_stock": 99244,
-          "diff": -1,
-          "desc": "售出 1 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 205,
-      "total_amount": 7354.08,
+      "total_qty": 206,
+      "total_amount": 7443.98,
       "items": [
         {
           "title": "好想你nia",
@@ -1163,9 +1163,9 @@
         {
           "title": "【预售】一璐发发新年SET·尹子璐周边",
           "item_id": "7932995361",
-          "stock_display": "980",
-          "qty": 20,
-          "amount": 1203.0,
+          "stock_display": "979",
+          "qty": 21,
+          "amount": 1292.9,
           "skus": [
             {
               "sku_title": "红包（每份内含5个）",
@@ -1198,9 +1198,9 @@
             {
               "sku_title": "新年周边ALL IN",
               "price": 89.9,
-              "stock": 189,
-              "qty": 11,
-              "amount": 988.9000000000001
+              "stock": 188,
+              "qty": 12,
+              "amount": 1078.8000000000002
             }
           ]
         },
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:28:56",
+          "item": "【预售】一璐发发新年SET·尹子璐周边",
+          "sku": "新年周边ALL IN",
+          "prev_stock": 189,
+          "curr_stock": 188,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "19:28:10",
           "item": "好想你nia",
