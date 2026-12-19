@@ -1,26 +1,26 @@
 {
-  "update_time": "2026-12-19 21:52:31",
+  "update_time": "2026-12-19 21:53:16",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥12834.56",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥13345.44",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 5144,
-      "total_amount": 11089.6,
+      "total_qty": 5145,
+      "total_amount": 11108.84,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "115778",
-          "qty": 4222,
-          "amount": 9836.199999999999,
+          "stock_display": "115777",
+          "qty": 4223,
+          "amount": 9855.439999999999,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9805,
-              "qty": 195,
-              "amount": 3751.7999999999997
+              "stock": 9804,
+              "qty": 196,
+              "amount": 3771.0399999999995
             },
             {
               "sku_title": "造景贴纸",
@@ -130,6 +130,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "21:53:16",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9805,
+          "curr_stock": 9804,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "21:52:31",
           "item": "朔风鸣渡",
@@ -1020,36 +1029,27 @@
           "curr_stock": 98411,
           "diff": -5,
           "desc": "售出 5 件"
-        },
-        {
-          "time": "20:28:08",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98417,
-          "curr_stock": 98416,
-          "diff": -1,
-          "desc": "售出 1 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 461,
-      "total_amount": 23924.16,
+      "total_qty": 463,
+      "total_amount": 24454.280000000002,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "785",
-          "qty": 415,
-          "amount": 21247.96,
+          "stock_display": "783",
+          "qty": 417,
+          "amount": 21778.08,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 137,
-              "qty": 363,
-              "amount": 3673.5599999999995
+              "stock": 136,
+              "qty": 364,
+              "amount": 3683.68
             },
             {
               "sku_title": "快乐",
@@ -1061,9 +1061,9 @@
             {
               "sku_title": "幸福",
               "price": 520.0,
-              "stock": 88,
-              "qty": 12,
-              "amount": 6240.0
+              "stock": 87,
+              "qty": 13,
+              "amount": 6760.0
             },
             {
               "sku_title": "平安",
@@ -1257,6 +1257,24 @@
         }
       ],
       "changes": [
+        {
+          "time": "21:53:16",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 137,
+          "curr_stock": 136,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "21:53:16",
+          "item": "好想你nia",
+          "sku": "幸福",
+          "prev_stock": 88,
+          "curr_stock": 87,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "21:52:31",
           "item": "好想你nia",
@@ -2136,24 +2154,6 @@
           "sku": "新年周边ALL IN",
           "prev_stock": 189,
           "curr_stock": 188,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "19:28:10",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 337,
-          "curr_stock": 336,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "19:27:25",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "新年周边ALL IN",
-          "prev_stock": 190,
-          "curr_stock": 189,
           "diff": -1,
           "desc": "售出 1 件"
         }
