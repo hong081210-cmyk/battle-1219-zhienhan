@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-19 19:36:31",
+  "update_time": "2026-12-19 19:37:17",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥1120.76",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥1173.56",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
@@ -1034,8 +1034,8 @@
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 215,
-      "total_amount": 7793.8,
+      "total_qty": 217,
+      "total_amount": 7846.6,
       "items": [
         {
           "title": "好想你nia",
@@ -1163,9 +1163,9 @@
         {
           "title": "【预售】一璐发发新年SET·尹子璐周边",
           "item_id": "7932995361",
-          "stock_display": "978",
-          "qty": 22,
-          "amount": 1382.8,
+          "stock_display": "976",
+          "qty": 24,
+          "amount": 1435.6,
           "skus": [
             {
               "sku_title": "红包（每份内含5个）",
@@ -1177,9 +1177,9 @@
             {
               "sku_title": "窗花（每份内含2个）",
               "price": 19.9,
-              "stock": 197,
-              "qty": 3,
-              "amount": 59.699999999999996
+              "stock": 196,
+              "qty": 4,
+              "amount": 79.6
             },
             {
               "sku_title": "亚克力桌面迷你夹板（赠台历卡片）",
@@ -1191,9 +1191,9 @@
             {
               "sku_title": "对联福字",
               "price": 32.9,
-              "stock": 199,
-              "qty": 1,
-              "amount": 32.9
+              "stock": 198,
+              "qty": 2,
+              "amount": 65.8
             },
             {
               "sku_title": "新年周边ALL IN",
@@ -1257,6 +1257,24 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:37:17",
+          "item": "【预售】一璐发发新年SET·尹子璐周边",
+          "sku": "窗花（每份内含2个）",
+          "prev_stock": 197,
+          "curr_stock": 196,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "19:37:17",
+          "item": "【预售】一璐发发新年SET·尹子璐周边",
+          "sku": "对联福字",
+          "prev_stock": 199,
+          "curr_stock": 198,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "19:35:00",
           "item": "【预售】一璐发发新年SET·尹子璐周边",
