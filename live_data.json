@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-19 21:34:11",
+  "update_time": "2026-12-19 21:34:56",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥5235.50",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥5220.50",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 4958,
-      "total_amount": 10769.0,
+      "total_qty": 4973,
+      "total_amount": 10784.0,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "115956",
-          "qty": 4044,
-          "amount": 9539.52,
+          "stock_display": "115941",
+          "qty": 4059,
+          "amount": 9554.52,
           "skus": [
             {
               "sku_title": "钥匙扣串",
@@ -32,9 +32,9 @@
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 96279,
-              "qty": 3721,
-              "amount": 3721.0
+              "stock": 96264,
+              "qty": 3736,
+              "amount": 3736.0
             }
           ]
         },
@@ -130,6 +130,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "21:34:56",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 96279,
+          "curr_stock": 96264,
+          "diff": -15,
+          "desc": "售出 15 件"
+        },
         {
           "time": "21:34:11",
           "item": "朔风鸣渡",
@@ -1020,15 +1029,6 @@
           "curr_stock": 9825,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "20:17:31",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9880,
-          "curr_stock": 9881,
-          "diff": 1,
-          "desc": "补货 1 件"
         }
       ]
     },
