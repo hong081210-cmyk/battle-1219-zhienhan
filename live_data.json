@@ -1,26 +1,26 @@
 {
-  "update_time": "2026-12-19 20:05:22",
+  "update_time": "2026-12-19 20:06:08",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥3810.54",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥3799.42",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1939,
-      "total_amount": 7105.119999999999,
+      "total_qty": 1942,
+      "total_amount": 7126.359999999999,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118508",
-          "qty": 1492,
-          "amount": 6372.879999999999,
+          "stock_display": "118505",
+          "qty": 1495,
+          "amount": 6394.119999999999,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9831,
-              "qty": 169,
-              "amount": 3251.56
+              "stock": 9830,
+              "qty": 170,
+              "amount": 3270.7999999999997
             },
             {
               "sku_title": "造景贴纸",
@@ -32,9 +32,9 @@
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 98795,
-              "qty": 1205,
-              "amount": 1205.0
+              "stock": 98793,
+              "qty": 1207,
+              "amount": 1207.0
             }
           ]
         },
@@ -130,6 +130,24 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:06:08",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9831,
+          "curr_stock": 9830,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "20:06:08",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 98795,
+          "curr_stock": 98793,
+          "diff": -2,
+          "desc": "售出 2 件"
+        },
         {
           "time": "20:05:22",
           "item": "朔风鸣渡",
@@ -1011,45 +1029,27 @@
           "curr_stock": 9867,
           "diff": -2,
           "desc": "售出 2 件"
-        },
-        {
-          "time": "18:58:35",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9903,
-          "curr_stock": 9902,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:58:35",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99171,
-          "curr_stock": 99151,
-          "diff": -20,
-          "desc": "售出 20 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 246,
-      "total_amount": 10915.66,
+      "total_qty": 247,
+      "total_amount": 10925.779999999999,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "984",
-          "qty": 216,
-          "amount": 9107.16,
+          "stock_display": "983",
+          "qty": 217,
+          "amount": 9117.279999999999,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 307,
-              "qty": 193,
-              "amount": 1953.1599999999999
+              "stock": 306,
+              "qty": 194,
+              "amount": 1963.2799999999997
             },
             {
               "sku_title": "快乐",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:06:08",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 307,
+          "curr_stock": 306,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "20:05:22",
           "item": "【预售】一璐发发新年SET·尹子璐周边",
