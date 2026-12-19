@@ -1,26 +1,26 @@
 {
-  "update_time": "2026-12-19 19:00:06",
+  "update_time": "2026-12-19 19:00:52",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥1155.39",
+  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥1195.29",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1468,
-      "total_amount": 5723.17,
+      "total_qty": 1474,
+      "total_amount": 5763.07,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118914",
-          "qty": 1086,
-          "amount": 5075.4,
+          "stock_display": "118909",
+          "qty": 1091,
+          "amount": 5098.639999999999,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9864,
-              "qty": 136,
-              "amount": 2616.64
+              "stock": 9863,
+              "qty": 137,
+              "amount": 2635.8799999999997
             },
             {
               "sku_title": "造景贴纸",
@@ -32,25 +32,25 @@
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 99149,
-              "qty": 851,
-              "amount": 851.0
+              "stock": 99145,
+              "qty": 855,
+              "amount": 855.0
             }
           ]
         },
         {
           "title": "占位胶带现货链接",
           "item_id": "7848966786",
-          "stock_display": "32",
-          "qty": 4,
-          "amount": 66.64,
+          "stock_display": "31",
+          "qty": 5,
+          "amount": 83.3,
           "skus": [
             {
               "sku_title": "默认直付",
               "price": 16.66,
-              "stock": 32,
-              "qty": 4,
-              "amount": 66.64
+              "stock": 31,
+              "qty": 5,
+              "amount": 83.3
             }
           ]
         },
@@ -130,6 +130,33 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:00:52",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9864,
+          "curr_stock": 9863,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "19:00:52",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 99149,
+          "curr_stock": 99145,
+          "diff": -4,
+          "desc": "售出 4 件"
+        },
+        {
+          "time": "19:00:52",
+          "item": "占位胶带现货链接",
+          "sku": "默认直付",
+          "prev_stock": 32,
+          "curr_stock": 31,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "19:00:06",
           "item": "朔风鸣渡",
@@ -1002,33 +1029,6 @@
           "curr_stock": 9912,
           "diff": -2,
           "desc": "售出 2 件"
-        },
-        {
-          "time": "18:25:57",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9935,
-          "curr_stock": 9934,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:25:57",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99317,
-          "curr_stock": 99314,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "18:25:12",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9915,
-          "curr_stock": 9914,
-          "diff": -1,
-          "desc": "售出 1 件"
         }
       ]
     },
@@ -1207,10 +1207,53 @@
         {
           "title": "LULU BAND｜冬日调频·周边补邮",
           "item_id": "7915233987",
-          "stock_display": "无库存字段",
+          "stock_display": "546",
           "qty": 0,
           "amount": 0.0,
-          "skus": []
+          "skus": [
+            {
+              "sku_title": "【不包含毛毯或U型枕】非偏远地区",
+              "price": 12.0,
+              "stock": 65,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【不包含毛毯或U型枕】偏远地区（海南、甘肃、内蒙古、青海、宁夏）",
+              "price": 14.0,
+              "stock": 100,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【不包含毛毯或U型枕】新疆、西藏地区",
+              "price": 16.0,
+              "stock": 100,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【包含毛毯或U型枕】非偏远地区",
+              "price": 16.0,
+              "stock": 85,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【包含毛毯或U型枕】偏远地区（海南、甘肃、内蒙古、青海、宁夏）",
+              "price": 18.0,
+              "stock": 97,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【包含毛毯或U型枕】新疆、西藏地区",
+              "price": 20.0,
+              "stock": 99,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
         }
       ],
       "changes": [
