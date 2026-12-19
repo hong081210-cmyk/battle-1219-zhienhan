@@ -1,12 +1,12 @@
 {
-  "update_time": "2026-12-19 20:15:14",
+  "update_time": "2026-12-19 20:16:00",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4107.10",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥3777.30",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1541,
-      "total_amount": 6828.799999999999,
+      "total_qty": 1972,
+      "total_amount": 7259.799999999999,
       "items": [
         {
           "title": "朔风鸣渡",
@@ -57,10 +57,18 @@
         {
           "title": "高会专项",
           "item_id": "7742511052",
-          "stock_display": "无库存字段",
-          "qty": 0,
-          "amount": 0.0,
-          "skus": []
+          "stock_display": "916252",
+          "qty": 431,
+          "amount": 431.0,
+          "skus": [
+            {
+              "sku_title": "默认直付",
+              "price": 1.0,
+              "stock": 916252,
+              "qty": 431,
+              "amount": 431.0
+            }
+          ]
         },
         {
           "title": "成长计划",
@@ -1026,15 +1034,15 @@
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 248,
-      "total_amount": 10935.9,
+      "total_qty": 249,
+      "total_amount": 11037.1,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "982",
-          "qty": 218,
-          "amount": 9127.4,
+          "stock_display": "981",
+          "qty": 219,
+          "amount": 9228.6,
           "skus": [
             {
               "sku_title": "健康",
@@ -1046,9 +1054,9 @@
             {
               "sku_title": "快乐",
               "price": 101.2,
-              "stock": 485,
-              "qty": 15,
-              "amount": 1518.0
+              "stock": 484,
+              "qty": 16,
+              "amount": 1619.2
             },
             {
               "sku_title": "幸福",
@@ -1249,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:16:00",
+          "item": "好想你nia",
+          "sku": "快乐",
+          "prev_stock": 485,
+          "curr_stock": 484,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "20:08:24",
           "item": "好想你nia",
