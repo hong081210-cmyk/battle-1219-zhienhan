@@ -1,9 +1,361 @@
 {
-  "update_time": "等待同步",
-  "window_status": "等待本地推送数据",
-  "battle_status": "等待数据初始化...",
+  "update_time": "2026-12-19 16:10:02",
+  "window_status": "🟢 18:00-22:00 实时采集中",
+  "battle_status": "⚖️ [智恩涵] 与 [尹子璐] 目前持平",
   "shops": {
-    "shop_a": { "name": "智恩涵", "total_amount": 0.0, "total_qty": 0, "items": [], "changes": [] },
-    "shop_b": { "name": "尹子璐", "total_amount": 0.0, "total_qty": 0, "items": [], "changes": [] }
+    "shop_a": {
+      "name": "智恩涵",
+      "total_qty": 0,
+      "total_amount": 0.0,
+      "items": [
+        {
+          "title": "朔风鸣渡",
+          "item_id": "7933084061",
+          "stock_display": "120000",
+          "qty": 0,
+          "amount": 0.0,
+          "skus": [
+            {
+              "sku_title": "钥匙扣串",
+              "price": 19.24,
+              "stock": 10000,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "造景贴纸",
+              "price": 16.24,
+              "stock": 10000,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "不兑换链接",
+              "price": 1.0,
+              "stock": 100000,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
+        },
+        {
+          "title": "占位胶带现货链接",
+          "item_id": "7848966786",
+          "stock_display": "37",
+          "qty": 0,
+          "amount": 0.0,
+          "skus": [
+            {
+              "sku_title": "默认直付",
+              "price": 16.66,
+              "stock": 37,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
+        },
+        {
+          "title": "高会专项",
+          "item_id": "7742511052",
+          "stock_display": "916683",
+          "qty": 0,
+          "amount": 0.0,
+          "skus": [
+            {
+              "sku_title": "默认直付",
+              "price": 1.0,
+              "stock": 916683,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
+        },
+        {
+          "title": "成长计划",
+          "item_id": "7734346535",
+          "stock_display": "823865",
+          "qty": 0,
+          "amount": 0.0,
+          "skus": [
+            {
+              "sku_title": "鸡蛋",
+              "price": 1.26,
+              "stock": 9678,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "牛奶",
+              "price": 4.29,
+              "stock": 9962,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "水蜜桃",
+              "price": 6.66,
+              "stock": 9954,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "巧克力",
+              "price": 8.88,
+              "stock": 9994,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "巧克力冰激凌",
+              "price": 10.94,
+              "stock": 9940,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "儿童套餐",
+              "price": 92.4,
+              "stock": 9989,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "冰西瓜",
+              "price": 5.2,
+              "stock": 764348,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    "shop_b": {
+      "name": "尹子璐",
+      "total_qty": 0,
+      "total_amount": 0.0,
+      "items": [
+        {
+          "title": "好想你nia",
+          "item_id": "7936175662",
+          "stock_display": "1200",
+          "qty": 0,
+          "amount": 0.0,
+          "skus": [
+            {
+              "sku_title": "健康",
+              "price": 10.12,
+              "stock": 500,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "快乐",
+              "price": 101.2,
+              "stock": 500,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "幸福",
+              "price": 520.0,
+              "stock": 100,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "平安",
+              "price": 1012.0,
+              "stock": 100,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
+        },
+        {
+          "title": "【现货】往期周边余量返场",
+          "item_id": "7936091048",
+          "stock_display": "391",
+          "qty": 0,
+          "amount": 0.0,
+          "skus": [
+            {
+              "sku_title": "布芭芭毛绒卡套",
+              "price": 48.0,
+              "stock": 73,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "布芭芭娃娃",
+              "price": 98.0,
+              "stock": 5,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "贴纸包",
+              "price": 19.9,
+              "stock": 15,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "卡头A款",
+              "price": 9.9,
+              "stock": 40,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "卡头B款",
+              "price": 9.9,
+              "stock": 40,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "卡背A款",
+              "price": 6.9,
+              "stock": 40,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "卡背B款",
+              "price": 6.9,
+              "stock": 40,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "双面折页",
+              "price": 9.9,
+              "stock": 40,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "信封A款",
+              "price": 9.9,
+              "stock": 30,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "信封B款",
+              "price": 9.9,
+              "stock": 30,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "封箱打包胶带",
+              "price": 19.5,
+              "stock": 38,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
+        },
+        {
+          "title": "【预售】一璐发发新年SET·尹子璐周边",
+          "item_id": "7932995361",
+          "stock_display": "1000",
+          "qty": 0,
+          "amount": 0.0,
+          "skus": [
+            {
+              "sku_title": "红包（每份内含5个）",
+              "price": 15.9,
+              "stock": 200,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "窗花（每份内含2个）",
+              "price": 19.9,
+              "stock": 200,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "亚克力桌面迷你夹板（赠台历卡片）",
+              "price": 29.9,
+              "stock": 200,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "对联福字",
+              "price": 32.9,
+              "stock": 200,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "新年周边ALL IN",
+              "price": 89.9,
+              "stock": 200,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
+        },
+        {
+          "title": "LULU BAND｜冬日调频·周边补邮",
+          "item_id": "7915233987",
+          "stock_display": "546",
+          "qty": 0,
+          "amount": 0.0,
+          "skus": [
+            {
+              "sku_title": "【不包含毛毯或U型枕】非偏远地区",
+              "price": 12.0,
+              "stock": 65,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【不包含毛毯或U型枕】偏远地区（海南、甘肃、内蒙古、青海、宁夏）",
+              "price": 14.0,
+              "stock": 100,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【不包含毛毯或U型枕】新疆、西藏地区",
+              "price": 16.0,
+              "stock": 100,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【包含毛毯或U型枕】非偏远地区",
+              "price": 16.0,
+              "stock": 85,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【包含毛毯或U型枕】偏远地区（海南、甘肃、内蒙古、青海、宁夏）",
+              "price": 18.0,
+              "stock": 97,
+              "qty": 0,
+              "amount": 0.0
+            },
+            {
+              "sku_title": "【包含毛毯或U型枕】新疆、西藏地区",
+              "price": 20.0,
+              "stock": 99,
+              "qty": 0,
+              "amount": 0.0
+            }
+          ]
+        }
+      ],
+      "changes": []
+    }
   }
 }
