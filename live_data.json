@@ -1,56 +1,56 @@
 {
-  "update_time": "2026-12-19 18:56:17",
+  "update_time": "2026-12-19 18:57:03",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥895.85",
+  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥975.23",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1422,
-      "total_amount": 5402.909999999999,
+      "total_qty": 1434,
+      "total_amount": 5482.29,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118959",
-          "qty": 1041,
-          "amount": 4771.799999999999,
+          "stock_display": "118948",
+          "qty": 1052,
+          "amount": 4834.5199999999995,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9874,
-              "qty": 126,
-              "amount": 2424.24
+              "stock": 9872,
+              "qty": 128,
+              "amount": 2462.72
             },
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9906,
-              "qty": 94,
-              "amount": 1526.56
+              "stock": 9905,
+              "qty": 95,
+              "amount": 1542.8
             },
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 99179,
-              "qty": 821,
-              "amount": 821.0
+              "stock": 99171,
+              "qty": 829,
+              "amount": 829.0
             }
           ]
         },
         {
           "title": "占位胶带现货链接",
           "item_id": "7848966786",
-          "stock_display": "33",
-          "qty": 3,
-          "amount": 49.980000000000004,
+          "stock_display": "32",
+          "qty": 4,
+          "amount": 66.64,
           "skus": [
             {
               "sku_title": "默认直付",
               "price": 16.66,
-              "stock": 33,
-              "qty": 3,
-              "amount": 49.980000000000004
+              "stock": 32,
+              "qty": 4,
+              "amount": 66.64
             }
           ]
         },
@@ -130,6 +130,42 @@
         }
       ],
       "changes": [
+        {
+          "time": "18:57:03",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9874,
+          "curr_stock": 9872,
+          "diff": -2,
+          "desc": "售出 2 件"
+        },
+        {
+          "time": "18:57:03",
+          "item": "朔风鸣渡",
+          "sku": "造景贴纸",
+          "prev_stock": 9906,
+          "curr_stock": 9905,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "18:57:03",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 99179,
+          "curr_stock": 99171,
+          "diff": -8,
+          "desc": "售出 8 件"
+        },
+        {
+          "time": "18:57:03",
+          "item": "占位胶带现货链接",
+          "sku": "默认直付",
+          "prev_stock": 33,
+          "curr_stock": 32,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "18:56:17",
           "item": "朔风鸣渡",
@@ -993,42 +1029,6 @@
           "curr_stock": 9676,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "18:21:25",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9921,
-          "curr_stock": 9920,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:21:25",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99332,
-          "curr_stock": 99331,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:20:39",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9923,
-          "curr_stock": 9921,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "18:20:39",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9939,
-          "curr_stock": 9937,
-          "diff": -2,
-          "desc": "售出 2 件"
         }
       ]
     },
