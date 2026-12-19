@@ -1,12 +1,12 @@
 {
-  "update_time": "2026-12-19 21:38:49",
+  "update_time": "2026-12-19 21:39:35",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥5710.50",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥5709.24",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 5003,
-      "total_amount": 10814.0,
+      "total_qty": 5004,
+      "total_amount": 10815.26,
       "items": [
         {
           "title": "朔风鸣渡",
@@ -73,16 +73,16 @@
         {
           "title": "成长计划",
           "item_id": "7734346535",
-          "stock_display": "823848",
-          "qty": 17,
-          "amount": 238.52,
+          "stock_display": "823847",
+          "qty": 18,
+          "amount": 239.78,
           "skus": [
             {
               "sku_title": "鸡蛋",
               "price": 1.26,
-              "stock": 9670,
-              "qty": 8,
-              "amount": 10.08
+              "stock": 9669,
+              "qty": 9,
+              "amount": 11.34
             },
             {
               "sku_title": "牛奶",
@@ -130,6 +130,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "21:39:35",
+          "item": "成长计划",
+          "sku": "鸡蛋",
+          "prev_stock": 9670,
+          "curr_stock": 9669,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "21:35:42",
           "item": "朔风鸣渡",
@@ -1020,15 +1029,6 @@
           "curr_stock": 98692,
           "diff": -24,
           "desc": "售出 24 件"
-        },
-        {
-          "time": "20:18:16",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98768,
-          "curr_stock": 98716,
-          "diff": -52,
-          "desc": "售出 52 件"
         }
       ]
     },
