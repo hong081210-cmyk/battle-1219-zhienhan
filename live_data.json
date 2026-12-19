@@ -1,40 +1,40 @@
 {
-  "update_time": "2026-12-19 19:20:35",
+  "update_time": "2026-12-19 19:21:21",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥624.97",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥655.99",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1766,
-      "total_amount": 6362.39,
+      "total_qty": 1769,
+      "total_amount": 6398.87,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118669",
-          "qty": 1331,
-          "amount": 5645.96,
+          "stock_display": "118666",
+          "qty": 1334,
+          "amount": 5682.44,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9852,
-              "qty": 148,
-              "amount": 2847.52
+              "stock": 9851,
+              "qty": 149,
+              "amount": 2866.7599999999998
             },
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9894,
-              "qty": 106,
-              "amount": 1721.4399999999998
+              "stock": 9893,
+              "qty": 107,
+              "amount": 1737.6799999999998
             },
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 98923,
-              "qty": 1077,
-              "amount": 1077.0
+              "stock": 98922,
+              "qty": 1078,
+              "amount": 1078.0
             }
           ]
         },
@@ -130,6 +130,33 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:21:21",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9852,
+          "curr_stock": 9851,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "19:21:21",
+          "item": "朔风鸣渡",
+          "sku": "造景贴纸",
+          "prev_stock": 9894,
+          "curr_stock": 9893,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "19:21:21",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 98923,
+          "curr_stock": 98922,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "19:20:35",
           "item": "朔风鸣渡",
@@ -1002,40 +1029,13 @@
           "curr_stock": 99260,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "18:36:33",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9899,
-          "curr_stock": 9898,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:36:33",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99274,
-          "curr_stock": 99261,
-          "diff": -13,
-          "desc": "售出 13 件"
-        },
-        {
-          "time": "18:35:48",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9902,
-          "curr_stock": 9899,
-          "diff": -3,
-          "desc": "售出 3 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 199,
-      "total_amount": 6987.360000000001,
+      "total_qty": 201,
+      "total_amount": 7054.860000000001,
       "items": [
         {
           "title": "好想你nia",
@@ -1077,16 +1077,16 @@
         {
           "title": "【现货】往期周边余量返场",
           "item_id": "7936091048",
-          "stock_display": "390",
-          "qty": 1,
-          "amount": 19.5,
+          "stock_display": "388",
+          "qty": 3,
+          "amount": 87.0,
           "skus": [
             {
               "sku_title": "布芭芭毛绒卡套",
               "price": 48.0,
-              "stock": 73,
-              "qty": 0,
-              "amount": 0.0
+              "stock": 72,
+              "qty": 1,
+              "amount": 48.0
             },
             {
               "sku_title": "布芭芭娃娃",
@@ -1154,9 +1154,9 @@
             {
               "sku_title": "封箱打包胶带",
               "price": 19.5,
-              "stock": 37,
-              "qty": 1,
-              "amount": 19.5
+              "stock": 36,
+              "qty": 2,
+              "amount": 39.0
             }
           ]
         },
@@ -1257,6 +1257,24 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:21:21",
+          "item": "【现货】往期周边余量返场",
+          "sku": "布芭芭毛绒卡套",
+          "prev_stock": 73,
+          "curr_stock": 72,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "19:21:21",
+          "item": "【现货】往期周边余量返场",
+          "sku": "封箱打包胶带",
+          "prev_stock": 37,
+          "curr_stock": 36,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "19:20:35",
           "item": "好想你nia",
