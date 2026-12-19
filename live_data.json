@@ -1,12 +1,12 @@
 {
-  "update_time": "2026-12-19 20:33:26",
+  "update_time": "2026-12-19 20:34:12",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4088.94",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4145.66",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 2653,
-      "total_amount": 8055.119999999999,
+      "total_qty": 2657,
+      "total_amount": 8059.119999999999,
       "items": [
         {
           "title": "朔风鸣渡",
@@ -57,16 +57,16 @@
         {
           "title": "高会专项",
           "item_id": "7742511052",
-          "stock_display": "916044",
-          "qty": 639,
-          "amount": 639.0,
+          "stock_display": "916040",
+          "qty": 643,
+          "amount": 643.0,
           "skus": [
             {
               "sku_title": "默认直付",
               "price": 1.0,
-              "stock": 916044,
-              "qty": 639,
-              "amount": 639.0
+              "stock": 916040,
+              "qty": 643,
+              "amount": 643.0
             }
           ]
         },
@@ -130,6 +130,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:34:12",
+          "item": "高会专项",
+          "sku": "默认直付",
+          "prev_stock": 916044,
+          "curr_stock": 916040,
+          "diff": -4,
+          "desc": "售出 4 件"
+        },
         {
           "time": "20:32:41",
           "item": "朔风鸣渡",
@@ -1020,36 +1029,27 @@
           "curr_stock": 98894,
           "diff": -24,
           "desc": "售出 24 件"
-        },
-        {
-          "time": "19:22:06",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98922,
-          "curr_stock": 98918,
-          "diff": -4,
-          "desc": "售出 4 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 299,
-      "total_amount": 12144.06,
+      "total_qty": 305,
+      "total_amount": 12204.779999999999,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "931",
-          "qty": 269,
-          "amount": 10335.56,
+          "stock_display": "925",
+          "qty": 275,
+          "amount": 10396.279999999999,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 257,
-              "qty": 243,
-              "amount": 2459.16
+              "stock": 251,
+              "qty": 249,
+              "amount": 2519.8799999999997
             },
             {
               "sku_title": "快乐",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:34:12",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 257,
+          "curr_stock": 251,
+          "diff": -6,
+          "desc": "售出 6 件"
+        },
         {
           "time": "20:33:26",
           "item": "好想你nia",
@@ -2147,15 +2156,6 @@
           "curr_stock": 498,
           "diff": -2,
           "desc": "售出 2 件"
-        },
-        {
-          "time": "18:13:50",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 485,
-          "curr_stock": 484,
-          "diff": -1,
-          "desc": "售出 1 件"
         }
       ]
     }
