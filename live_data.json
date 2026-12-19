@@ -1,40 +1,40 @@
 {
-  "update_time": "2026-12-19 19:25:54",
+  "update_time": "2026-12-19 19:26:39",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥718.19",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥741.23",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1808,
-      "total_amount": 6437.87,
+      "total_qty": 1816,
+      "total_amount": 6512.83,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118635",
-          "qty": 1365,
-          "amount": 5713.44,
+          "stock_display": "118627",
+          "qty": 1373,
+          "amount": 5788.4,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9851,
-              "qty": 149,
-              "amount": 2866.7599999999998
+              "stock": 9849,
+              "qty": 151,
+              "amount": 2905.24
             },
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9893,
-              "qty": 107,
-              "amount": 1737.6799999999998
+              "stock": 9891,
+              "qty": 109,
+              "amount": 1770.1599999999999
             },
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 98891,
-              "qty": 1109,
-              "amount": 1109.0
+              "stock": 98887,
+              "qty": 1113,
+              "amount": 1113.0
             }
           ]
         },
@@ -130,6 +130,33 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:26:39",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9851,
+          "curr_stock": 9849,
+          "diff": -2,
+          "desc": "售出 2 件"
+        },
+        {
+          "time": "19:26:39",
+          "item": "朔风鸣渡",
+          "sku": "造景贴纸",
+          "prev_stock": 9893,
+          "curr_stock": 9891,
+          "diff": -2,
+          "desc": "售出 2 件"
+        },
+        {
+          "time": "19:26:39",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 98891,
+          "curr_stock": 98887,
+          "diff": -4,
+          "desc": "售出 4 件"
+        },
         {
           "time": "19:25:54",
           "item": "朔风鸣渡",
@@ -1002,40 +1029,13 @@
           "curr_stock": 9916,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "18:41:07",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99250,
-          "curr_stock": 99245,
-          "diff": -5,
-          "desc": "售出 5 件"
-        },
-        {
-          "time": "18:40:21",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99251,
-          "curr_stock": 99250,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:39:36",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9918,
-          "curr_stock": 9917,
-          "diff": -1,
-          "desc": "售出 1 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 202,
-      "total_amount": 7156.0599999999995,
+      "total_qty": 203,
+      "total_amount": 7254.0599999999995,
       "items": [
         {
           "title": "好想你nia",
@@ -1077,9 +1077,9 @@
         {
           "title": "【现货】往期周边余量返场",
           "item_id": "7936091048",
-          "stock_display": "388",
-          "qty": 3,
-          "amount": 87.0,
+          "stock_display": "387",
+          "qty": 4,
+          "amount": 185.0,
           "skus": [
             {
               "sku_title": "布芭芭毛绒卡套",
@@ -1091,9 +1091,9 @@
             {
               "sku_title": "布芭芭娃娃",
               "price": 98.0,
-              "stock": 5,
-              "qty": 0,
-              "amount": 0.0
+              "stock": 4,
+              "qty": 1,
+              "amount": 98.0
             },
             {
               "sku_title": "贴纸包",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:26:39",
+          "item": "【现货】往期周边余量返场",
+          "sku": "布芭芭娃娃",
+          "prev_stock": 5,
+          "curr_stock": 4,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "19:22:06",
           "item": "好想你nia",
