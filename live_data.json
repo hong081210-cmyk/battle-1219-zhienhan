@@ -1,12 +1,12 @@
 {
-  "update_time": "2026-12-19 17:48:28",
+  "update_time": "2026-12-19 17:49:29",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥16.66",
+  "battle_status": "⚖️ [智恩涵] 与 [尹子璐] 目前持平",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1,
-      "total_amount": 16.66,
+      "total_qty": 0,
+      "total_amount": 0.0,
       "items": [
         {
           "title": "朔风鸣渡",
@@ -42,15 +42,15 @@
           "title": "占位胶带现货链接",
           "item_id": "7848966786",
           "stock_display": "36",
-          "qty": 1,
-          "amount": 16.66,
+          "qty": 0,
+          "amount": 0.0,
           "skus": [
             {
               "sku_title": "默认直付",
               "price": 16.66,
               "stock": 36,
-              "qty": 1,
-              "amount": 16.66
+              "qty": 0,
+              "amount": 0.0
             }
           ]
         },
@@ -129,35 +129,7 @@
           ]
         }
       ],
-      "changes": [
-        {
-          "time": "17:31:50",
-          "item": "成长计划",
-          "sku": "鸡蛋",
-          "prev_stock": 9677,
-          "curr_stock": 9678,
-          "diff": 1,
-          "desc": "补货 1 件"
-        },
-        {
-          "time": "17:31:05",
-          "item": "占位胶带现货链接",
-          "sku": "默认直付",
-          "prev_stock": 37,
-          "curr_stock": 36,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "17:31:05",
-          "item": "成长计划",
-          "sku": "鸡蛋",
-          "prev_stock": 9678,
-          "curr_stock": 9677,
-          "diff": -1,
-          "desc": "售出 1 件"
-        }
-      ]
+      "changes": []
     },
     "shop_b": {
       "name": "尹子璐",
