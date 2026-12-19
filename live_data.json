@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-19 18:29:44",
+  "update_time": "2026-12-19 18:30:30",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥3259.33",
+  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥3213.97",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1218,
-      "total_amount": 4200.41,
+      "total_qty": 1223,
+      "total_amount": 4266.37,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "119139",
-          "qty": 861,
-          "amount": 3599.88,
+          "stock_display": "119134",
+          "qty": 866,
+          "amount": 3665.8399999999997,
           "skus": [
             {
               "sku_title": "钥匙扣串",
@@ -25,16 +25,16 @@
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9928,
-              "qty": 72,
-              "amount": 1169.28
+              "stock": 9924,
+              "qty": 76,
+              "amount": 1234.2399999999998
             },
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 99301,
-              "qty": 699,
-              "amount": 699.0
+              "stock": 99300,
+              "qty": 700,
+              "amount": 700.0
             }
           ]
         },
@@ -130,6 +130,24 @@
         }
       ],
       "changes": [
+        {
+          "time": "18:30:30",
+          "item": "朔风鸣渡",
+          "sku": "造景贴纸",
+          "prev_stock": 9928,
+          "curr_stock": 9924,
+          "diff": -4,
+          "desc": "售出 4 件"
+        },
+        {
+          "time": "18:30:30",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 99301,
+          "curr_stock": 99300,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "18:29:44",
           "item": "朔风鸣渡",
@@ -1011,52 +1029,34 @@
           "curr_stock": 9961,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "18:02:26",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9973,
-          "curr_stock": 9969,
-          "diff": -4,
-          "desc": "售出 4 件"
-        },
-        {
-          "time": "18:02:26",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9984,
-          "curr_stock": 9981,
-          "diff": -3,
-          "desc": "售出 3 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 30,
-      "total_amount": 941.08,
+      "total_qty": 32,
+      "total_amount": 1052.4,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "1178",
-          "qty": 22,
-          "amount": 495.88,
+          "stock_display": "1176",
+          "qty": 24,
+          "amount": 607.2,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 481,
-              "qty": 19,
-              "amount": 192.27999999999997
+              "stock": 480,
+              "qty": 20,
+              "amount": 202.39999999999998
             },
             {
               "sku_title": "快乐",
               "price": 101.2,
-              "stock": 497,
-              "qty": 3,
-              "amount": 303.6
+              "stock": 496,
+              "qty": 4,
+              "amount": 404.8
             },
             {
               "sku_title": "幸福",
@@ -1257,6 +1257,24 @@
         }
       ],
       "changes": [
+        {
+          "time": "18:30:30",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 481,
+          "curr_stock": 480,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "18:30:30",
+          "item": "好想你nia",
+          "sku": "快乐",
+          "prev_stock": 497,
+          "curr_stock": 496,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "18:29:44",
           "item": "好想你nia",
