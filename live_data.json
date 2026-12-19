@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-19 20:57:43",
+  "update_time": "2026-12-19 20:58:29",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥5472.22",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥5339.56",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 3150,
-      "total_amount": 8699.740000000002,
+      "total_qty": 3277,
+      "total_amount": 8832.400000000001,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "117658",
-          "qty": 2342,
-          "amount": 7581.92,
+          "stock_display": "117532",
+          "qty": 2468,
+          "amount": 7707.92,
           "skus": [
             {
               "sku_title": "钥匙扣串",
@@ -32,9 +32,9 @@
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 97966,
-              "qty": 2034,
-              "amount": 2034.0
+              "stock": 97840,
+              "qty": 2160,
+              "amount": 2160.0
             }
           ]
         },
@@ -73,9 +73,9 @@
         {
           "title": "成长计划",
           "item_id": "7734346535",
-          "stock_display": "823849",
-          "qty": 16,
-          "amount": 231.86,
+          "stock_display": "823848",
+          "qty": 17,
+          "amount": 238.52,
           "skus": [
             {
               "sku_title": "鸡蛋",
@@ -94,9 +94,9 @@
             {
               "sku_title": "水蜜桃",
               "price": 6.66,
-              "stock": 9954,
-              "qty": 0,
-              "amount": 0.0
+              "stock": 9953,
+              "qty": 1,
+              "amount": 6.66
             },
             {
               "sku_title": "巧克力",
@@ -130,6 +130,24 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:58:29",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 97966,
+          "curr_stock": 97840,
+          "diff": -126,
+          "desc": "售出 126 件"
+        },
+        {
+          "time": "20:58:29",
+          "item": "成长计划",
+          "sku": "水蜜桃",
+          "prev_stock": 9954,
+          "curr_stock": 9953,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "20:57:43",
           "item": "朔风鸣渡",
@@ -1011,24 +1029,6 @@
           "curr_stock": 98842,
           "diff": -11,
           "desc": "售出 11 件"
-        },
-        {
-          "time": "19:45:38",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9885,
-          "curr_stock": 9884,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "19:45:38",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98860,
-          "curr_stock": 98853,
-          "diff": -7,
-          "desc": "售出 7 件"
         }
       ]
     },
