@@ -1,26 +1,26 @@
 {
-  "update_time": "2026-12-19 18:12:20",
+  "update_time": "2026-12-19 18:13:05",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥2718.29",
+  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥2666.87",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 968,
-      "total_amount": 2959.9899999999993,
+      "total_qty": 970,
+      "total_amount": 2998.4699999999993,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "119276",
-          "qty": 724,
-          "amount": 2686.8399999999997,
+          "stock_display": "119274",
+          "qty": 726,
+          "amount": 2725.3199999999997,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9935,
-              "qty": 65,
-              "amount": 1250.6
+              "stock": 9933,
+              "qty": 67,
+              "amount": 1289.08
             },
             {
               "sku_title": "造景贴纸",
@@ -130,6 +130,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "18:13:05",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9935,
+          "curr_stock": 9933,
+          "diff": -2,
+          "desc": "售出 2 件"
+        },
         {
           "time": "18:12:20",
           "item": "朔风鸣渡",
@@ -584,8 +593,8 @@
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 16,
-      "total_amount": 241.7,
+      "total_qty": 17,
+      "total_amount": 331.6,
       "items": [
         {
           "title": "好想你nia",
@@ -713,9 +722,9 @@
         {
           "title": "【预售】一璐发发新年SET·尹子璐周边",
           "item_id": "7932995361",
-          "stock_display": "999",
-          "qty": 1,
-          "amount": 89.9,
+          "stock_display": "998",
+          "qty": 2,
+          "amount": 179.8,
           "skus": [
             {
               "sku_title": "红包（每份内含5个）",
@@ -748,9 +757,9 @@
             {
               "sku_title": "新年周边ALL IN",
               "price": 89.9,
-              "stock": 199,
-              "qty": 1,
-              "amount": 89.9
+              "stock": 198,
+              "qty": 2,
+              "amount": 179.8
             }
           ]
         },
@@ -807,6 +816,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "18:13:05",
+          "item": "【预售】一璐发发新年SET·尹子璐周边",
+          "sku": "新年周边ALL IN",
+          "prev_stock": 199,
+          "curr_stock": 198,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "18:09:17",
           "item": "【预售】一璐发发新年SET·尹子璐周边",
