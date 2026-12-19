@@ -1,40 +1,40 @@
 {
-  "update_time": "2026-12-19 18:19:08",
+  "update_time": "2026-12-19 18:19:54",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥2884.61",
+  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥2921.09",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1143,
-      "total_amount": 3579.8499999999995,
+      "total_qty": 1146,
+      "total_amount": 3616.33,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "119209",
-          "qty": 791,
-          "amount": 3091.6399999999994,
+          "stock_display": "119206",
+          "qty": 794,
+          "amount": 3128.12,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9924,
-              "qty": 76,
-              "amount": 1462.2399999999998
+              "stock": 9923,
+              "qty": 77,
+              "amount": 1481.4799999999998
             },
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9940,
-              "qty": 60,
-              "amount": 974.3999999999999
+              "stock": 9939,
+              "qty": 61,
+              "amount": 990.6399999999999
             },
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 99345,
-              "qty": 655,
-              "amount": 655.0
+              "stock": 99344,
+              "qty": 656,
+              "amount": 656.0
             }
           ]
         },
@@ -130,6 +130,33 @@
         }
       ],
       "changes": [
+        {
+          "time": "18:19:54",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9924,
+          "curr_stock": 9923,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "18:19:54",
+          "item": "朔风鸣渡",
+          "sku": "造景贴纸",
+          "prev_stock": 9940,
+          "curr_stock": 9939,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "18:19:54",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 99345,
+          "curr_stock": 99344,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "18:19:08",
           "item": "朔风鸣渡",
