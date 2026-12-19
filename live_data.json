@@ -1,40 +1,40 @@
 {
-  "update_time": "2026-12-19 18:46:25",
+  "update_time": "2026-12-19 18:47:10",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥1938.15",
+  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥1860.07",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1334,
-      "total_amount": 4928.049999999999,
+      "total_qty": 1340,
+      "total_amount": 4900.569999999999,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "119024",
-          "qty": 976,
-          "amount": 4326.5199999999995,
+          "stock_display": "119018",
+          "qty": 982,
+          "amount": 4299.039999999999,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9889,
-              "qty": 111,
-              "amount": 2135.64
+              "stock": 9890,
+              "qty": 110,
+              "amount": 2116.3999999999996
             },
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9913,
-              "qty": 87,
-              "amount": 1412.8799999999999
+              "stock": 9914,
+              "qty": 86,
+              "amount": 1396.6399999999999
             },
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 99222,
-              "qty": 778,
-              "amount": 778.0
+              "stock": 99214,
+              "qty": 786,
+              "amount": 786.0
             }
           ]
         },
@@ -130,6 +130,33 @@
         }
       ],
       "changes": [
+        {
+          "time": "18:47:10",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9889,
+          "curr_stock": 9890,
+          "diff": 1,
+          "desc": "补货 1 件"
+        },
+        {
+          "time": "18:47:10",
+          "item": "朔风鸣渡",
+          "sku": "造景贴纸",
+          "prev_stock": 9913,
+          "curr_stock": 9914,
+          "diff": 1,
+          "desc": "补货 1 件"
+        },
+        {
+          "time": "18:47:10",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 99222,
+          "curr_stock": 99214,
+          "diff": -8,
+          "desc": "售出 8 件"
+        },
         {
           "time": "18:46:25",
           "item": "朔风鸣渡",
@@ -1002,54 +1029,27 @@
           "curr_stock": 9934,
           "diff": 1,
           "desc": "补货 1 件"
-        },
-        {
-          "time": "18:13:50",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9949,
-          "curr_stock": 9948,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:13:05",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9935,
-          "curr_stock": 9933,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "18:12:20",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9936,
-          "curr_stock": 9935,
-          "diff": -1,
-          "desc": "售出 1 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 112,
-      "total_amount": 2989.9,
+      "total_qty": 117,
+      "total_amount": 3040.5,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "1099",
-          "qty": 101,
-          "amount": 2479.4,
+          "stock_display": "1094",
+          "qty": 106,
+          "amount": 2530.0,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 405,
-              "qty": 95,
-              "amount": 961.4
+              "stock": 400,
+              "qty": 100,
+              "amount": 1011.9999999999999
             },
             {
               "sku_title": "快乐",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "18:47:10",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 405,
+          "curr_stock": 400,
+          "diff": -5,
+          "desc": "售出 5 件"
+        },
         {
           "time": "18:46:25",
           "item": "好想你nia",
