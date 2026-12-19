@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-19 20:30:24",
+  "update_time": "2026-12-19 20:31:10",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4064.86",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4056.98",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
       "total_qty": 2599,
-      "total_amount": 7977.999999999999,
+      "total_amount": 7985.879999999999,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118056",
-          "qty": 1944,
-          "amount": 7037.759999999999,
+          "stock_display": "118057",
+          "qty": 1943,
+          "amount": 7036.759999999999,
           "skus": [
             {
               "sku_title": "钥匙扣串",
@@ -32,9 +32,9 @@
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 98355,
-              "qty": 1645,
-              "amount": 1645.0
+              "stock": 98356,
+              "qty": 1644,
+              "amount": 1644.0
             }
           ]
         },
@@ -73,9 +73,9 @@
         {
           "title": "成长计划",
           "item_id": "7734346535",
-          "stock_display": "823854",
-          "qty": 11,
-          "amount": 217.94,
+          "stock_display": "823853",
+          "qty": 12,
+          "amount": 226.82,
           "skus": [
             {
               "sku_title": "鸡蛋",
@@ -101,9 +101,9 @@
             {
               "sku_title": "巧克力",
               "price": 8.88,
-              "stock": 9994,
-              "qty": 0,
-              "amount": 0.0
+              "stock": 9993,
+              "qty": 1,
+              "amount": 8.88
             },
             {
               "sku_title": "巧克力冰激凌",
@@ -130,6 +130,24 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:31:10",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 98355,
+          "curr_stock": 98356,
+          "diff": 1,
+          "desc": "补货 1 件"
+        },
+        {
+          "time": "20:31:10",
+          "item": "成长计划",
+          "sku": "巧克力",
+          "prev_stock": 9994,
+          "curr_stock": 9993,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "20:30:24",
           "item": "朔风鸣渡",
@@ -1009,24 +1027,6 @@
           "sku": "不兑换链接",
           "prev_stock": 98923,
           "curr_stock": 98922,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "19:20:35",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98976,
-          "curr_stock": 98923,
-          "diff": -53,
-          "desc": "售出 53 件"
-        },
-        {
-          "time": "19:19:50",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9853,
-          "curr_stock": 9852,
           "diff": -1,
           "desc": "售出 1 件"
         }
