@@ -1,40 +1,40 @@
 {
-  "update_time": "2026-12-19 18:59:20",
+  "update_time": "2026-12-19 19:00:06",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥1108.79",
+  "battle_status": "📈 [智恩涵] 领先 [尹子璐] ￥1155.39",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1463,
-      "total_amount": 5666.45,
+      "total_qty": 1468,
+      "total_amount": 5723.17,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118919",
-          "qty": 1081,
-          "amount": 5018.679999999999,
+          "stock_display": "118914",
+          "qty": 1086,
+          "amount": 5075.4,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9866,
-              "qty": 134,
-              "amount": 2578.16
+              "stock": 9864,
+              "qty": 136,
+              "amount": 2616.64
             },
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9902,
-              "qty": 98,
-              "amount": 1591.5199999999998
+              "stock": 9901,
+              "qty": 99,
+              "amount": 1607.7599999999998
             },
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 99151,
-              "qty": 849,
-              "amount": 849.0
+              "stock": 99149,
+              "qty": 851,
+              "amount": 851.0
             }
           ]
         },
@@ -130,6 +130,33 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:00:06",
+          "item": "朔风鸣渡",
+          "sku": "钥匙扣串",
+          "prev_stock": 9866,
+          "curr_stock": 9864,
+          "diff": -2,
+          "desc": "售出 2 件"
+        },
+        {
+          "time": "19:00:06",
+          "item": "朔风鸣渡",
+          "sku": "造景贴纸",
+          "prev_stock": 9902,
+          "curr_stock": 9901,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
+        {
+          "time": "19:00:06",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 99151,
+          "curr_stock": 99149,
+          "diff": -2,
+          "desc": "售出 2 件"
+        },
         {
           "time": "18:59:20",
           "item": "朔风鸣渡",
@@ -1002,54 +1029,27 @@
           "curr_stock": 9914,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "18:25:12",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99326,
-          "curr_stock": 99317,
-          "diff": -9,
-          "desc": "售出 9 件"
-        },
-        {
-          "time": "18:23:41",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9916,
-          "curr_stock": 9915,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:23:41",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99327,
-          "curr_stock": 99326,
-          "diff": -1,
-          "desc": "售出 1 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 149,
-      "total_amount": 4557.66,
+      "total_qty": 150,
+      "total_amount": 4567.78,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "1066",
-          "qty": 134,
-          "amount": 3687.56,
+          "stock_display": "1065",
+          "qty": 135,
+          "amount": 3697.68,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 377,
-              "qty": 123,
-              "amount": 1244.76
+              "stock": 376,
+              "qty": 124,
+              "amount": 1254.8799999999999
             },
             {
               "sku_title": "快乐",
@@ -1207,56 +1207,22 @@
         {
           "title": "LULU BAND｜冬日调频·周边补邮",
           "item_id": "7915233987",
-          "stock_display": "546",
+          "stock_display": "无库存字段",
           "qty": 0,
           "amount": 0.0,
-          "skus": [
-            {
-              "sku_title": "【不包含毛毯或U型枕】非偏远地区",
-              "price": 12.0,
-              "stock": 65,
-              "qty": 0,
-              "amount": 0.0
-            },
-            {
-              "sku_title": "【不包含毛毯或U型枕】偏远地区（海南、甘肃、内蒙古、青海、宁夏）",
-              "price": 14.0,
-              "stock": 100,
-              "qty": 0,
-              "amount": 0.0
-            },
-            {
-              "sku_title": "【不包含毛毯或U型枕】新疆、西藏地区",
-              "price": 16.0,
-              "stock": 100,
-              "qty": 0,
-              "amount": 0.0
-            },
-            {
-              "sku_title": "【包含毛毯或U型枕】非偏远地区",
-              "price": 16.0,
-              "stock": 85,
-              "qty": 0,
-              "amount": 0.0
-            },
-            {
-              "sku_title": "【包含毛毯或U型枕】偏远地区（海南、甘肃、内蒙古、青海、宁夏）",
-              "price": 18.0,
-              "stock": 97,
-              "qty": 0,
-              "amount": 0.0
-            },
-            {
-              "sku_title": "【包含毛毯或U型枕】新疆、西藏地区",
-              "price": 20.0,
-              "stock": 99,
-              "qty": 0,
-              "amount": 0.0
-            }
-          ]
+          "skus": []
         }
       ],
       "changes": [
+        {
+          "time": "19:00:06",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 377,
+          "curr_stock": 376,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "18:57:49",
           "item": "好想你nia",
