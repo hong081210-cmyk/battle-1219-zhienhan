@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-19 20:48:36",
+  "update_time": "2026-12-19 20:49:22",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4686.20",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4716.56",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
@@ -1034,22 +1034,22 @@
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 326,
-      "total_amount": 12866.3,
+      "total_qty": 329,
+      "total_amount": 12896.66,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "906",
-          "qty": 294,
-          "amount": 10861.8,
+          "stock_display": "903",
+          "qty": 297,
+          "amount": 10892.16,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 235,
-              "qty": 265,
-              "amount": 2681.7999999999997
+              "stock": 232,
+              "qty": 268,
+              "amount": 2712.16
             },
             {
               "sku_title": "快乐",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:49:22",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 235,
+          "curr_stock": 232,
+          "diff": -3,
+          "desc": "售出 3 件"
+        },
         {
           "time": "20:47:04",
           "item": "好想你nia",
@@ -2147,15 +2156,6 @@
           "curr_stock": 430,
           "diff": -49,
           "desc": "售出 49 件"
-        },
-        {
-          "time": "18:35:03",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "亚克力桌面迷你夹板（赠台历卡片）",
-          "prev_stock": 199,
-          "curr_stock": 198,
-          "diff": -1,
-          "desc": "售出 1 件"
         }
       ]
     }
