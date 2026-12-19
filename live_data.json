@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-19 21:25:50",
+  "update_time": "2026-12-19 21:26:35",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥5114.86",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥5161.86",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 4795,
-      "total_amount": 10517.8,
+      "total_qty": 4796,
+      "total_amount": 10518.8,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "116067",
-          "qty": 3933,
-          "amount": 9340.32,
+          "stock_display": "116066",
+          "qty": 3934,
+          "amount": 9341.32,
           "skus": [
             {
               "sku_title": "钥匙扣串",
@@ -32,9 +32,9 @@
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 96385,
-              "qty": 3615,
-              "amount": 3615.0
+              "stock": 96384,
+              "qty": 3616,
+              "amount": 3616.0
             }
           ]
         },
@@ -130,6 +130,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "21:26:35",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 96385,
+          "curr_stock": 96384,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "21:23:33",
           "item": "朔风鸣渡",
@@ -1020,22 +1029,13 @@
           "curr_stock": 9828,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "20:09:10",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98785,
-          "curr_stock": 98771,
-          "diff": -14,
-          "desc": "售出 14 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 368,
-      "total_amount": 15632.66,
+      "total_qty": 369,
+      "total_amount": 15680.66,
       "items": [
         {
           "title": "好想你nia",
@@ -1077,16 +1077,16 @@
         {
           "title": "【现货】往期周边余量返场",
           "item_id": "7936091048",
-          "stock_display": "384",
-          "qty": 7,
-          "amount": 479.0,
+          "stock_display": "383",
+          "qty": 8,
+          "amount": 527.0,
           "skus": [
             {
               "sku_title": "布芭芭毛绒卡套",
               "price": 48.0,
-              "stock": 72,
-              "qty": 1,
-              "amount": 48.0
+              "stock": 71,
+              "qty": 2,
+              "amount": 96.0
             },
             {
               "sku_title": "布芭芭娃娃",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "21:26:35",
+          "item": "【现货】往期周边余量返场",
+          "sku": "布芭芭毛绒卡套",
+          "prev_stock": 72,
+          "curr_stock": 71,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "21:25:50",
           "item": "好想你nia",
@@ -2145,15 +2154,6 @@
           "sku": "新年周边ALL IN",
           "prev_stock": 196,
           "curr_stock": 195,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:47:56",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 495,
-          "curr_stock": 494,
           "diff": -1,
           "desc": "售出 1 件"
         }
