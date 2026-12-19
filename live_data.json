@@ -1,0 +1,9 @@
+{
+  "update_time": "等待同步",
+  "window_status": "等待本地推送数据",
+  "battle_status": "等待数据初始化...",
+  "shops": {
+    "shop_a": { "name": "智恩涵", "total_amount": 0.0, "total_qty": 0, "items": [], "changes": [] },
+    "shop_b": { "name": "尹子璐", "total_amount": 0.0, "total_qty": 0, "items": [], "changes": [] }
+  }
+}
