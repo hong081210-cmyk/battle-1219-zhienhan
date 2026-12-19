@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-19 20:28:53",
+  "update_time": "2026-12-19 20:29:39",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4110.74",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥4065.86",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 2543,
-      "total_amount": 7921.999999999999,
+      "total_qty": 2598,
+      "total_amount": 7976.999999999999,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118112",
-          "qty": 1888,
-          "amount": 6981.759999999999,
+          "stock_display": "118057",
+          "qty": 1943,
+          "amount": 7036.759999999999,
           "skus": [
             {
               "sku_title": "钥匙扣串",
@@ -32,9 +32,9 @@
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 98411,
-              "qty": 1589,
-              "amount": 1589.0
+              "stock": 98356,
+              "qty": 1644,
+              "amount": 1644.0
             }
           ]
         },
@@ -130,6 +130,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:29:39",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 98411,
+          "curr_stock": 98356,
+          "diff": -55,
+          "desc": "售出 55 件"
+        },
         {
           "time": "20:28:53",
           "item": "朔风鸣渡",
@@ -1020,36 +1029,27 @@
           "curr_stock": 9894,
           "diff": -1,
           "desc": "售出 1 件"
-        },
-        {
-          "time": "19:19:04",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 99034,
-          "curr_stock": 98976,
-          "diff": -58,
-          "desc": "售出 58 件"
         }
       ]
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 297,
-      "total_amount": 12032.74,
+      "total_qty": 298,
+      "total_amount": 12042.86,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "933",
-          "qty": 267,
-          "amount": 10224.24,
+          "stock_display": "932",
+          "qty": 268,
+          "amount": 10234.36,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 258,
-              "qty": 242,
-              "amount": 2449.04
+              "stock": 257,
+              "qty": 243,
+              "amount": 2459.16
             },
             {
               "sku_title": "快乐",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "20:29:39",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 258,
+          "curr_stock": 257,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "20:27:23",
           "item": "好想你nia",
@@ -2145,15 +2154,6 @@
           "sku": "新年周边ALL IN",
           "prev_stock": 199,
           "curr_stock": 198,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "18:09:17",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "新年周边ALL IN",
-          "prev_stock": 200,
-          "curr_stock": 199,
           "diff": -1,
           "desc": "售出 1 件"
         }
