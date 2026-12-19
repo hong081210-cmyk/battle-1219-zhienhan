@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-19 19:27:25",
+  "update_time": "2026-12-19 19:28:10",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥791.65",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥801.77",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
@@ -1034,22 +1034,22 @@
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 204,
-      "total_amount": 7343.96,
+      "total_qty": 205,
+      "total_amount": 7354.08,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "1020",
-          "qty": 180,
-          "amount": 5955.96,
+          "stock_display": "1019",
+          "qty": 181,
+          "amount": 5966.08,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 337,
-              "qty": 163,
-              "amount": 1649.56
+              "stock": 336,
+              "qty": 164,
+              "amount": 1659.6799999999998
             },
             {
               "sku_title": "快乐",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:28:10",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 337,
+          "curr_stock": 336,
+          "diff": -1,
+          "desc": "售出 1 件"
+        },
         {
           "time": "19:27:25",
           "item": "【预售】一璐发发新年SET·尹子璐周边",
