@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-19 19:38:48",
+  "update_time": "2026-12-19 19:39:34",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥1149.32",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥1145.32",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 1839,
-      "total_amount": 6697.28,
+      "total_qty": 1843,
+      "total_amount": 6701.28,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "118605",
-          "qty": 1395,
-          "amount": 5968.5599999999995,
+          "stock_display": "118601",
+          "qty": 1399,
+          "amount": 5972.5599999999995,
           "skus": [
             {
               "sku_title": "钥匙扣串",
@@ -32,9 +32,9 @@
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 98874,
-              "qty": 1126,
-              "amount": 1126.0
+              "stock": 98870,
+              "qty": 1130,
+              "amount": 1130.0
             }
           ]
         },
@@ -130,6 +130,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:39:34",
+          "item": "朔风鸣渡",
+          "sku": "不兑换链接",
+          "prev_stock": 98874,
+          "curr_stock": 98870,
+          "diff": -4,
+          "desc": "售出 4 件"
+        },
         {
           "time": "19:38:02",
           "item": "朔风鸣渡",
@@ -1020,15 +1029,6 @@
           "curr_stock": 9959,
           "diff": -2,
           "desc": "售出 2 件"
-        },
-        {
-          "time": "18:47:10",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9889,
-          "curr_stock": 9890,
-          "diff": 1,
-          "desc": "补货 1 件"
         }
       ]
     },
