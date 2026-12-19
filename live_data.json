@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-19 19:10:45",
+  "update_time": "2026-12-19 19:11:31",
   "window_status": "🟢 18:00-22:00 实时采集中",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥262.37",
+  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥312.97",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
@@ -1034,22 +1034,22 @@
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 180,
-      "total_amount": 6194.120000000001,
+      "total_qty": 185,
+      "total_amount": 6244.719999999999,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
-          "stock_display": "1040",
-          "qty": 160,
-          "amount": 5061.52,
+          "stock_display": "1035",
+          "qty": 165,
+          "amount": 5112.12,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
-              "stock": 354,
-              "qty": 146,
-              "amount": 1477.52
+              "stock": 349,
+              "qty": 151,
+              "amount": 1528.12
             },
             {
               "sku_title": "快乐",
@@ -1257,6 +1257,15 @@
         }
       ],
       "changes": [
+        {
+          "time": "19:11:31",
+          "item": "好想你nia",
+          "sku": "健康",
+          "prev_stock": 354,
+          "curr_stock": 349,
+          "diff": -5,
+          "desc": "售出 5 件"
+        },
         {
           "time": "19:09:14",
           "item": "好想你nia",
