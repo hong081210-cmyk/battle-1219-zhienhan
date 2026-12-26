@@ -1,1076 +1,175 @@
 {
-  "update_time": "2026-12-19 22:04:41",
-  "window_status": "⏳ 未到统计时间（今日 18:00 自动开始采集，当前 00:12:49）",
-  "battle_status": "📈 [尹子璐] 领先 [智恩涵] ￥18809.06",
+  "update_time": "2026-12-26 16:43:23",
+  "window_status": "🟢 18:00-22:00 实时采集中",
+  "battle_status": "⚖️ [智恩涵] 与 [尹子璐] 目前持平",
   "shops": {
     "shop_a": {
       "name": "智恩涵",
-      "total_qty": 6390,
-      "total_amount": 12530.500000000002,
+      "total_qty": 0,
+      "total_amount": 0.0,
       "items": [
         {
           "title": "朔风鸣渡",
           "item_id": "7933084061",
-          "stock_display": "114533",
-          "qty": 5467,
-          "amount": 11275.84,
+          "stock_display": "114643",
+          "qty": 0,
+          "amount": 0.0,
           "skus": [
             {
               "sku_title": "钥匙扣串",
               "price": 19.24,
-              "stock": 9796,
-              "qty": 204,
-              "amount": 3924.9599999999996
+              "stock": 9801,
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "造景贴纸",
               "price": 16.24,
-              "stock": 9863,
-              "qty": 137,
-              "amount": 2224.8799999999997
+              "stock": 9870,
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "不兑换链接",
               "price": 1.0,
-              "stock": 94874,
-              "qty": 5126,
-              "amount": 5126.0
+              "stock": 94972,
+              "qty": 0,
+              "amount": 0.0
             }
           ]
         },
         {
           "title": "占位胶带现货链接",
           "item_id": "7848966786",
-          "stock_display": "29",
-          "qty": 7,
-          "amount": 116.62,
+          "stock_display": "18",
+          "qty": 0,
+          "amount": 0.0,
           "skus": [
             {
               "sku_title": "默认直付",
               "price": 16.66,
-              "stock": 29,
-              "qty": 7,
-              "amount": 116.62
+              "stock": 18,
+              "qty": 0,
+              "amount": 0.0
             }
           ]
         },
         {
           "title": "高会专项",
           "item_id": "7742511052",
-          "stock_display": "915786",
-          "qty": 897,
-          "amount": 897.0,
+          "stock_display": "915699",
+          "qty": 0,
+          "amount": 0.0,
           "skus": [
             {
               "sku_title": "默认直付",
               "price": 1.0,
-              "stock": 915786,
-              "qty": 897,
-              "amount": 897.0
+              "stock": 915699,
+              "qty": 0,
+              "amount": 0.0
             }
           ]
         },
         {
           "title": "成长计划",
           "item_id": "7734346535",
-          "stock_display": "823846",
-          "qty": 19,
-          "amount": 241.04000000000002,
+          "stock_display": "823842",
+          "qty": 0,
+          "amount": 0.0,
           "skus": [
             {
               "sku_title": "鸡蛋",
               "price": 1.26,
-              "stock": 9668,
-              "qty": 10,
-              "amount": 12.6
+              "stock": 9666,
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "牛奶",
               "price": 4.29,
               "stock": 9958,
-              "qty": 4,
-              "amount": 17.16
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "水蜜桃",
               "price": 6.66,
               "stock": 9953,
-              "qty": 1,
-              "amount": 6.66
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "巧克力",
               "price": 8.88,
               "stock": 9993,
-              "qty": 1,
-              "amount": 8.88
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "巧克力冰激凌",
               "price": 10.94,
               "stock": 9939,
-              "qty": 1,
-              "amount": 10.94
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "儿童套餐",
               "price": 92.4,
-              "stock": 9987,
-              "qty": 2,
-              "amount": 184.8
+              "stock": 9986,
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "冰西瓜",
               "price": 5.2,
-              "stock": 764348,
+              "stock": 764347,
               "qty": 0,
               "amount": 0.0
             }
           ]
         }
       ],
-      "changes": [
-        {
-          "time": "22:03:55",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9797,
-          "curr_stock": 9796,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "22:03:55",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9864,
-          "curr_stock": 9863,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "22:03:55",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 94875,
-          "curr_stock": 94874,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "22:01:38",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9798,
-          "curr_stock": 9797,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "22:00:52",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9799,
-          "curr_stock": 9798,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "22:00:06",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 94876,
-          "curr_stock": 94875,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:58:35",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9802,
-          "curr_stock": 9799,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "21:58:35",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 94939,
-          "curr_stock": 94876,
-          "diff": -63,
-          "desc": "售出 63 件"
-        },
-        {
-          "time": "21:57:49",
-          "item": "成长计划",
-          "sku": "鸡蛋",
-          "prev_stock": 9669,
-          "curr_stock": 9668,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:57:04",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 95108,
-          "curr_stock": 94939,
-          "diff": -169,
-          "desc": "售出 169 件"
-        },
-        {
-          "time": "21:56:18",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9865,
-          "curr_stock": 9864,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:55:33",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96108,
-          "curr_stock": 95108,
-          "diff": -1000,
-          "desc": "售出 1000 件"
-        },
-        {
-          "time": "21:54:47",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9803,
-          "curr_stock": 9802,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:54:02",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9804,
-          "curr_stock": 9803,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:53:16",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9805,
-          "curr_stock": 9804,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:52:31",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9806,
-          "curr_stock": 9805,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:52:31",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9866,
-          "curr_stock": 9865,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:49:27",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 915787,
-          "curr_stock": 915786,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:47:56",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96118,
-          "curr_stock": 96108,
-          "diff": -10,
-          "desc": "售出 10 件"
-        },
-        {
-          "time": "21:47:10",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 915789,
-          "curr_stock": 915787,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:46:25",
-          "item": "占位胶带现货链接",
-          "sku": "默认直付",
-          "prev_stock": 30,
-          "curr_stock": 29,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:45:40",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96122,
-          "curr_stock": 96118,
-          "diff": -4,
-          "desc": "售出 4 件"
-        },
-        {
-          "time": "21:45:40",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 915790,
-          "curr_stock": 915789,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:44:54",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9808,
-          "curr_stock": 9806,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:44:54",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9868,
-          "curr_stock": 9866,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:44:54",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 915791,
-          "curr_stock": 915790,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:44:09",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 915792,
-          "curr_stock": 915791,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:43:23",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96174,
-          "curr_stock": 96122,
-          "diff": -52,
-          "desc": "售出 52 件"
-        },
-        {
-          "time": "21:42:37",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96175,
-          "curr_stock": 96174,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:41:51",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96182,
-          "curr_stock": 96175,
-          "diff": -7,
-          "desc": "售出 7 件"
-        },
-        {
-          "time": "21:41:06",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9809,
-          "curr_stock": 9808,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:41:06",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96234,
-          "curr_stock": 96182,
-          "diff": -52,
-          "desc": "售出 52 件"
-        },
-        {
-          "time": "21:39:35",
-          "item": "成长计划",
-          "sku": "鸡蛋",
-          "prev_stock": 9670,
-          "curr_stock": 9669,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:35:42",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96264,
-          "curr_stock": 96234,
-          "diff": -30,
-          "desc": "售出 30 件"
-        },
-        {
-          "time": "21:34:56",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96279,
-          "curr_stock": 96264,
-          "diff": -15,
-          "desc": "售出 15 件"
-        },
-        {
-          "time": "21:34:11",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96331,
-          "curr_stock": 96279,
-          "diff": -52,
-          "desc": "售出 52 件"
-        },
-        {
-          "time": "21:34:11",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 915844,
-          "curr_stock": 915792,
-          "diff": -52,
-          "desc": "售出 52 件"
-        },
-        {
-          "time": "21:33:25",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9869,
-          "curr_stock": 9868,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:31:54",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9810,
-          "curr_stock": 9809,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:31:54",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96332,
-          "curr_stock": 96331,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:31:08",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9811,
-          "curr_stock": 9810,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:29:37",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9813,
-          "curr_stock": 9811,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:28:51",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96384,
-          "curr_stock": 96332,
-          "diff": -52,
-          "desc": "售出 52 件"
-        },
-        {
-          "time": "21:26:35",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96385,
-          "curr_stock": 96384,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:23:33",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96388,
-          "curr_stock": 96385,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "21:22:47",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96395,
-          "curr_stock": 96388,
-          "diff": -7,
-          "desc": "售出 7 件"
-        },
-        {
-          "time": "21:22:01",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96396,
-          "curr_stock": 96395,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:21:15",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96398,
-          "curr_stock": 96396,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:20:30",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96598,
-          "curr_stock": 96398,
-          "diff": -200,
-          "desc": "售出 200 件"
-        },
-        {
-          "time": "21:20:30",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 915896,
-          "curr_stock": 915844,
-          "diff": -52,
-          "desc": "售出 52 件"
-        },
-        {
-          "time": "21:18:59",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9814,
-          "curr_stock": 9813,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:18:59",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96650,
-          "curr_stock": 96598,
-          "diff": -52,
-          "desc": "售出 52 件"
-        },
-        {
-          "time": "21:16:43",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9815,
-          "curr_stock": 9814,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:15:12",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9816,
-          "curr_stock": 9815,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:15:12",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96776,
-          "curr_stock": 96650,
-          "diff": -126,
-          "desc": "售出 126 件"
-        },
-        {
-          "time": "21:11:24",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 96777,
-          "curr_stock": 96776,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:10:38",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97147,
-          "curr_stock": 96777,
-          "diff": -370,
-          "desc": "售出 370 件"
-        },
-        {
-          "time": "21:09:52",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97148,
-          "curr_stock": 97147,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:09:07",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9870,
-          "curr_stock": 9869,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:09:07",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97153,
-          "curr_stock": 97148,
-          "diff": -5,
-          "desc": "售出 5 件"
-        },
-        {
-          "time": "21:08:22",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9817,
-          "curr_stock": 9816,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:08:22",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9872,
-          "curr_stock": 9870,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:08:22",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97154,
-          "curr_stock": 97153,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:07:36",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97155,
-          "curr_stock": 97154,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:06:51",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9873,
-          "curr_stock": 9872,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:06:05",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97156,
-          "curr_stock": 97155,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:04:34",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97208,
-          "curr_stock": 97156,
-          "diff": -52,
-          "desc": "售出 52 件"
-        },
-        {
-          "time": "21:03:02",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9818,
-          "curr_stock": 9817,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:03:02",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9874,
-          "curr_stock": 9873,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:02:17",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97209,
-          "curr_stock": 97208,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:00:00",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97335,
-          "curr_stock": 97209,
-          "diff": -126,
-          "desc": "售出 126 件"
-        },
-        {
-          "time": "20:59:14",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97840,
-          "curr_stock": 97335,
-          "diff": -505,
-          "desc": "售出 505 件"
-        },
-        {
-          "time": "20:59:14",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 915897,
-          "curr_stock": 915896,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:58:29",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 97966,
-          "curr_stock": 97840,
-          "diff": -126,
-          "desc": "售出 126 件"
-        },
-        {
-          "time": "20:58:29",
-          "item": "成长计划",
-          "sku": "水蜜桃",
-          "prev_stock": 9954,
-          "curr_stock": 9953,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:57:43",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98270,
-          "curr_stock": 97966,
-          "diff": -304,
-          "desc": "售出 304 件"
-        },
-        {
-          "time": "20:57:43",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 916024,
-          "curr_stock": 915897,
-          "diff": -127,
-          "desc": "售出 127 件"
-        },
-        {
-          "time": "20:56:57",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9819,
-          "curr_stock": 9818,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:56:57",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 916025,
-          "curr_stock": 916024,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:56:11",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98271,
-          "curr_stock": 98270,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:55:26",
-          "item": "占位胶带现货链接",
-          "sku": "默认直付",
-          "prev_stock": 31,
-          "curr_stock": 30,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:55:26",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 916026,
-          "curr_stock": 916025,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:53:55",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 916029,
-          "curr_stock": 916026,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "20:53:10",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98273,
-          "curr_stock": 98271,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "20:53:10",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 916030,
-          "curr_stock": 916029,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:52:24",
-          "item": "成长计划",
-          "sku": "鸡蛋",
-          "prev_stock": 9671,
-          "curr_stock": 9670,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:51:38",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9875,
-          "curr_stock": 9874,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:50:53",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9876,
-          "curr_stock": 9875,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:50:53",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 916035,
-          "curr_stock": 916030,
-          "diff": -5,
-          "desc": "售出 5 件"
-        },
-        {
-          "time": "20:50:07",
-          "item": "高会专项",
-          "sku": "默认直付",
-          "prev_stock": 916040,
-          "curr_stock": 916035,
-          "diff": -5,
-          "desc": "售出 5 件"
-        },
-        {
-          "time": "20:47:50",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9877,
-          "curr_stock": 9876,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:47:04",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9878,
-          "curr_stock": 9877,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:44:48",
-          "item": "朔风鸣渡",
-          "sku": "造景贴纸",
-          "prev_stock": 9879,
-          "curr_stock": 9878,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:44:48",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98276,
-          "curr_stock": 98273,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "20:44:02",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98278,
-          "curr_stock": 98276,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "20:42:32",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98282,
-          "curr_stock": 98278,
-          "diff": -4,
-          "desc": "售出 4 件"
-        },
-        {
-          "time": "20:41:46",
-          "item": "朔风鸣渡",
-          "sku": "钥匙扣串",
-          "prev_stock": 9820,
-          "curr_stock": 9819,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:41:01",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98283,
-          "curr_stock": 98282,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:40:15",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98286,
-          "curr_stock": 98283,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "20:39:30",
-          "item": "朔风鸣渡",
-          "sku": "不兑换链接",
-          "prev_stock": 98290,
-          "curr_stock": 98286,
-          "diff": -4,
-          "desc": "售出 4 件"
-        }
-      ]
+      "changes": []
     },
     "shop_b": {
       "name": "尹子璐",
-      "total_qty": 559,
-      "total_amount": 31339.559999999998,
+      "total_qty": 0,
+      "total_amount": 0.0,
       "items": [
         {
           "title": "好想你nia",
           "item_id": "7936175662",
           "stock_display": "701",
-          "qty": 499,
-          "amount": 28199.559999999998,
+          "qty": 0,
+          "amount": 0.0,
           "skus": [
             {
               "sku_title": "健康",
               "price": 10.12,
               "stock": 67,
-              "qty": 433,
-              "amount": 4381.96
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "快乐",
               "price": 101.2,
               "stock": 462,
-              "qty": 38,
-              "amount": 3845.6
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "幸福",
               "price": 520.0,
               "stock": 83,
-              "qty": 17,
-              "amount": 8840.0
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "平安",
               "price": 1012.0,
               "stock": 89,
-              "qty": 11,
-              "amount": 11132.0
+              "qty": 0,
+              "amount": 0.0
             }
           ]
         },
@@ -1078,29 +177,29 @@
           "title": "【现货】往期周边余量返场",
           "item_id": "7936091048",
           "stock_display": "379",
-          "qty": 12,
-          "amount": 702.8,
+          "qty": 0,
+          "amount": 0.0,
           "skus": [
             {
               "sku_title": "布芭芭毛绒卡套",
               "price": 48.0,
               "stock": 70,
-              "qty": 3,
-              "amount": 144.0
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "布芭芭娃娃",
               "price": 98.0,
               "stock": 0,
-              "qty": 5,
-              "amount": 490.0
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "贴纸包",
               "price": 19.9,
               "stock": 14,
-              "qty": 1,
-              "amount": 19.9
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "卡头A款",
@@ -1141,8 +240,8 @@
               "sku_title": "信封A款",
               "price": 9.9,
               "stock": 29,
-              "qty": 1,
-              "amount": 9.9
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "信封B款",
@@ -1155,59 +254,59 @@
               "sku_title": "封箱打包胶带",
               "price": 19.5,
               "stock": 36,
-              "qty": 2,
-              "amount": 39.0
+              "qty": 0,
+              "amount": 0.0
             }
           ]
         },
         {
           "title": "【预售】一璐发发新年SET·尹子璐周边",
           "item_id": "7932995361",
-          "stock_display": "952",
-          "qty": 48,
-          "amount": 2437.2,
+          "stock_display": "951",
+          "qty": 0,
+          "amount": 0.0,
           "skus": [
             {
               "sku_title": "红包（每份内含5个）",
               "price": 15.9,
               "stock": 190,
-              "qty": 10,
-              "amount": 159.0
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "窗花（每份内含2个）",
               "price": 19.9,
               "stock": 193,
-              "qty": 7,
-              "amount": 139.29999999999998
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "亚克力桌面迷你夹板（赠台历卡片）",
               "price": 29.9,
               "stock": 193,
-              "qty": 7,
-              "amount": 209.29999999999998
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "对联福字",
               "price": 32.9,
               "stock": 196,
-              "qty": 4,
-              "amount": 131.6
+              "qty": 0,
+              "amount": 0.0
             },
             {
               "sku_title": "新年周边ALL IN",
               "price": 89.9,
-              "stock": 180,
-              "qty": 20,
-              "amount": 1798.0
+              "stock": 179,
+              "qty": 0,
+              "amount": 0.0
             }
           ]
         },
         {
           "title": "LULU BAND｜冬日调频·周边补邮",
           "item_id": "7915233987",
-          "stock_display": "546",
+          "stock_display": "542",
           "qty": 0,
           "amount": 0.0,
           "skus": [
@@ -1235,7 +334,7 @@
             {
               "sku_title": "【包含毛毯或U型枕】非偏远地区",
               "price": 16.0,
-              "stock": 85,
+              "stock": 81,
               "qty": 0,
               "amount": 0.0
             },
@@ -1256,908 +355,7 @@
           ]
         }
       ],
-      "changes": [
-        {
-          "time": "22:01:38",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 65,
-          "curr_stock": 67,
-          "diff": 2,
-          "desc": "补货 2 件"
-        },
-        {
-          "time": "22:00:52",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 67,
-          "curr_stock": 65,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "22:00:06",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 463,
-          "curr_stock": 462,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "22:00:06",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "亚克力桌面迷你夹板（赠台历卡片）",
-          "prev_stock": 194,
-          "curr_stock": 193,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:59:20",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 75,
-          "curr_stock": 67,
-          "diff": -8,
-          "desc": "售出 8 件"
-        },
-        {
-          "time": "21:59:20",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 464,
-          "curr_stock": 463,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:59:20",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "红包（每份内含5个）",
-          "prev_stock": 191,
-          "curr_stock": 190,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:58:35",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 84,
-          "curr_stock": 75,
-          "diff": -9,
-          "desc": "售出 9 件"
-        },
-        {
-          "time": "21:58:35",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 84,
-          "curr_stock": 83,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:57:49",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 91,
-          "curr_stock": 84,
-          "diff": -7,
-          "desc": "售出 7 件"
-        },
-        {
-          "time": "21:57:49",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 85,
-          "curr_stock": 84,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:57:49",
-          "item": "好想你nia",
-          "sku": "平安",
-          "prev_stock": 91,
-          "curr_stock": 89,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:57:04",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 117,
-          "curr_stock": 91,
-          "diff": -26,
-          "desc": "售出 26 件"
-        },
-        {
-          "time": "21:57:04",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 465,
-          "curr_stock": 464,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:57:04",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 86,
-          "curr_stock": 85,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:57:04",
-          "item": "好想你nia",
-          "sku": "平安",
-          "prev_stock": 92,
-          "curr_stock": 91,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:57:04",
-          "item": "【现货】往期周边余量返场",
-          "sku": "布芭芭毛绒卡套",
-          "prev_stock": 71,
-          "curr_stock": 70,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:57:04",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "红包（每份内含5个）",
-          "prev_stock": 193,
-          "curr_stock": 191,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:56:18",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 118,
-          "curr_stock": 117,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:56:18",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 466,
-          "curr_stock": 465,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:56:18",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 87,
-          "curr_stock": 86,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:55:33",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 127,
-          "curr_stock": 118,
-          "diff": -9,
-          "desc": "售出 9 件"
-        },
-        {
-          "time": "21:55:33",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 468,
-          "curr_stock": 466,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:55:33",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "红包（每份内含5个）",
-          "prev_stock": 194,
-          "curr_stock": 193,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:54:47",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 133,
-          "curr_stock": 127,
-          "diff": -6,
-          "desc": "售出 6 件"
-        },
-        {
-          "time": "21:54:47",
-          "item": "【现货】往期周边余量返场",
-          "sku": "布芭芭娃娃",
-          "prev_stock": 1,
-          "curr_stock": 0,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:54:47",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "窗花（每份内含2个）",
-          "prev_stock": 195,
-          "curr_stock": 193,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:54:47",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "亚克力桌面迷你夹板（赠台历卡片）",
-          "prev_stock": 195,
-          "curr_stock": 194,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:54:02",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 136,
-          "curr_stock": 133,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "21:54:02",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "红包（每份内含5个）",
-          "prev_stock": 196,
-          "curr_stock": 194,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:54:02",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "对联福字",
-          "prev_stock": 197,
-          "curr_stock": 196,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:54:02",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "新年周边ALL IN",
-          "prev_stock": 181,
-          "curr_stock": 180,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:53:16",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 137,
-          "curr_stock": 136,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:53:16",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 88,
-          "curr_stock": 87,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:52:31",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 141,
-          "curr_stock": 137,
-          "diff": -4,
-          "desc": "售出 4 件"
-        },
-        {
-          "time": "21:51:45",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 151,
-          "curr_stock": 141,
-          "diff": -10,
-          "desc": "售出 10 件"
-        },
-        {
-          "time": "21:51:45",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "新年周边ALL IN",
-          "prev_stock": 182,
-          "curr_stock": 181,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:50:59",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 152,
-          "curr_stock": 151,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:50:59",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 469,
-          "curr_stock": 468,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:50:59",
-          "item": "好想你nia",
-          "sku": "平安",
-          "prev_stock": 95,
-          "curr_stock": 92,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "21:50:59",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "新年周边ALL IN",
-          "prev_stock": 183,
-          "curr_stock": 182,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:50:13",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 470,
-          "curr_stock": 469,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:49:27",
-          "item": "好想你nia",
-          "sku": "平安",
-          "prev_stock": 96,
-          "curr_stock": 95,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:48:42",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 472,
-          "curr_stock": 470,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:47:56",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "新年周边ALL IN",
-          "prev_stock": 184,
-          "curr_stock": 183,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:47:10",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 157,
-          "curr_stock": 152,
-          "diff": -5,
-          "desc": "售出 5 件"
-        },
-        {
-          "time": "21:47:10",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 473,
-          "curr_stock": 472,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:46:25",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 158,
-          "curr_stock": 157,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:45:40",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 164,
-          "curr_stock": 158,
-          "diff": -6,
-          "desc": "售出 6 件"
-        },
-        {
-          "time": "21:44:54",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 173,
-          "curr_stock": 164,
-          "diff": -9,
-          "desc": "售出 9 件"
-        },
-        {
-          "time": "21:44:54",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 474,
-          "curr_stock": 473,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:44:54",
-          "item": "好想你nia",
-          "sku": "平安",
-          "prev_stock": 97,
-          "curr_stock": 96,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:44:54",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "新年周边ALL IN",
-          "prev_stock": 185,
-          "curr_stock": 184,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:44:09",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 174,
-          "curr_stock": 173,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:44:09",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 89,
-          "curr_stock": 88,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:44:09",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "亚克力桌面迷你夹板（赠台历卡片）",
-          "prev_stock": 196,
-          "curr_stock": 195,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:43:23",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 176,
-          "curr_stock": 174,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "21:43:23",
-          "item": "【现货】往期周边余量返场",
-          "sku": "贴纸包",
-          "prev_stock": 15,
-          "curr_stock": 14,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:43:23",
-          "item": "【现货】往期周边余量返场",
-          "sku": "信封A款",
-          "prev_stock": 30,
-          "curr_stock": 29,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:43:23",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "新年周边ALL IN",
-          "prev_stock": 186,
-          "curr_stock": 185,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:42:37",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 187,
-          "curr_stock": 176,
-          "diff": -11,
-          "desc": "售出 11 件"
-        },
-        {
-          "time": "21:42:37",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 475,
-          "curr_stock": 474,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:42:37",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "红包（每份内含5个）",
-          "prev_stock": 197,
-          "curr_stock": 196,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:42:37",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "窗花（每份内含2个）",
-          "prev_stock": 196,
-          "curr_stock": 195,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:42:37",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "亚克力桌面迷你夹板（赠台历卡片）",
-          "prev_stock": 197,
-          "curr_stock": 196,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:41:51",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 190,
-          "curr_stock": 187,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "21:38:01",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 90,
-          "curr_stock": 89,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:34:11",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 476,
-          "curr_stock": 475,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:33:25",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 195,
-          "curr_stock": 190,
-          "diff": -5,
-          "desc": "售出 5 件"
-        },
-        {
-          "time": "21:33:25",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 477,
-          "curr_stock": 476,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:31:54",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 201,
-          "curr_stock": 195,
-          "diff": -6,
-          "desc": "售出 6 件"
-        },
-        {
-          "time": "21:29:37",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 202,
-          "curr_stock": 201,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:26:35",
-          "item": "【现货】往期周边余量返场",
-          "sku": "布芭芭毛绒卡套",
-          "prev_stock": 72,
-          "curr_stock": 71,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:25:50",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 212,
-          "curr_stock": 202,
-          "diff": -10,
-          "desc": "售出 10 件"
-        },
-        {
-          "time": "21:22:01",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 230,
-          "curr_stock": 212,
-          "diff": -18,
-          "desc": "售出 18 件"
-        },
-        {
-          "time": "21:19:44",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 225,
-          "curr_stock": 230,
-          "diff": 5,
-          "desc": "补货 5 件"
-        },
-        {
-          "time": "21:18:59",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 230,
-          "curr_stock": 225,
-          "diff": -5,
-          "desc": "售出 5 件"
-        },
-        {
-          "time": "21:15:12",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 91,
-          "curr_stock": 90,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:10:38",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 478,
-          "curr_stock": 477,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:08:22",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 231,
-          "curr_stock": 230,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:06:05",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "红包（每份内含5个）",
-          "prev_stock": 198,
-          "curr_stock": 197,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:04:34",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 232,
-          "curr_stock": 231,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "21:02:17",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 92,
-          "curr_stock": 91,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:56:57",
-          "item": "好想你nia",
-          "sku": "幸福",
-          "prev_stock": 94,
-          "curr_stock": 92,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "20:53:55",
-          "item": "【预售】一璐发发新年SET·尹子璐周边",
-          "sku": "对联福字",
-          "prev_stock": 198,
-          "curr_stock": 197,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:51:38",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 480,
-          "curr_stock": 478,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "20:49:22",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 235,
-          "curr_stock": 232,
-          "diff": -3,
-          "desc": "售出 3 件"
-        },
-        {
-          "time": "20:47:04",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 236,
-          "curr_stock": 235,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:47:04",
-          "item": "【现货】往期周边余量返场",
-          "sku": "布芭芭娃娃",
-          "prev_stock": 2,
-          "curr_stock": 1,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:44:48",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 237,
-          "curr_stock": 236,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:42:32",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 242,
-          "curr_stock": 237,
-          "diff": -5,
-          "desc": "售出 5 件"
-        },
-        {
-          "time": "20:41:46",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 481,
-          "curr_stock": 480,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:41:01",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 244,
-          "curr_stock": 242,
-          "diff": -2,
-          "desc": "售出 2 件"
-        },
-        {
-          "time": "20:40:15",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 480,
-          "curr_stock": 481,
-          "diff": 1,
-          "desc": "补货 1 件"
-        },
-        {
-          "time": "20:39:30",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 481,
-          "curr_stock": 480,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:38:45",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 250,
-          "curr_stock": 244,
-          "diff": -6,
-          "desc": "售出 6 件"
-        },
-        {
-          "time": "20:37:14",
-          "item": "好想你nia",
-          "sku": "健康",
-          "prev_stock": 251,
-          "curr_stock": 250,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:37:14",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 482,
-          "curr_stock": 481,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:35:43",
-          "item": "好想你nia",
-          "sku": "快乐",
-          "prev_stock": 483,
-          "curr_stock": 482,
-          "diff": -1,
-          "desc": "售出 1 件"
-        },
-        {
-          "time": "20:35:43",
-          "item": "【现货】往期周边余量返场",
-          "sku": "布芭芭娃娃",
-          "prev_stock": 3,
-          "curr_stock": 2,
-          "diff": -1,
-          "desc": "售出 1 件"
-        }
-      ]
+      "changes": []
     }
   }
 }
